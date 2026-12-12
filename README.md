@@ -19,7 +19,7 @@ The bot supports market, limit, stop-limit, OCO, and TWAP orders. All actions an
 
 3.  **Install required libraries:**
     ```bash
-    pip install python-binance
+    pip install -r requirements.txt
     ```
 
 4.  **Set API Keys:**
